@@ -1,6 +1,3 @@
-
-
-````
 # 🎯 Learning Path Generator
 
 A personalized, dependency-aware learning roadmap generator that turns a career goal, existing skills, proficiency, and available study time into a structured learning plan.
@@ -17,11 +14,11 @@ Learning Path Generator helps learners answer a simple question:
 
 Instead of giving every learner the same generic roadmap, the application generates a personalized learning path based on:
 
-- Target role
-- Existing skills
-- Skill proficiency
-- Weekly study availability
-- Optional target timeline
+* Target role
+* Existing skills
+* Skill proficiency
+* Weekly study availability
+* Optional target timeline
 
 The roadmap also respects **skill dependencies**, ensuring foundational concepts appear before the topics that depend on them.
 
@@ -31,12 +28,12 @@ The roadmap also respects **skill dependencies**, ensuring foundational concepts
 
 Many learners struggle with:
 
-- Not knowing what to learn next
-- Relearning concepts they already understand
-- Jumping randomly between tutorials
-- Learning advanced topics before their prerequisites
-- Having no practical projects to reinforce learning
-- Creating unrealistic study schedules
+* Not knowing what to learn next
+* Relearning concepts they already understand
+* Jumping randomly between tutorials
+* Learning advanced topics before their prerequisites
+* Having no practical projects to reinforce learning
+* Creating unrealistic study schedules
 
 Learning Path Generator addresses these problems by turning a target role into a structured, personalized progression.
 
@@ -48,11 +45,11 @@ Learning Path Generator addresses these problems by turning a target role into a
 
 Generate a learning path based on the learner's:
 
-- Target role
-- Existing skills
-- Proficiency level
-- Weekly availability
-- Optional target timeline
+* Target role
+* Existing skills
+* Proficiency level
+* Weekly availability
+* Optional target timeline
 
 ### 🧠 Skill Gap Analysis
 
@@ -110,8 +107,7 @@ Weekly Scheduling
 Projects + Resources
      ↓
 Personalized Roadmap
-
-````
+```
 
 The engine combines role-specific skill mappings with dependency relationships and user-specific inputs to produce a tailored roadmap.
 
@@ -121,7 +117,7 @@ The engine combines role-specific skill mappings with dependency relationships a
 
 The application keeps roadmap generation logic separate from the presentation layer.
 
-```
+```text
                     React UI
                        │
                        │
@@ -155,7 +151,6 @@ The application keeps roadmap generation logic separate from the presentation la
                                     │
                                     ↓
                               Local Persistence
-
 ```
 
 There is no backend or external AI API dependency in the current version. Roadmap generation happens locally in the application.
@@ -164,12 +159,12 @@ There is no backend or external AI API dependency in the current version. Roadma
 
 ## 🛠️ Tech Stack
 
-- **React**
-- **Vite**
-- **JavaScript**
-- **Tailwind CSS**
-- **Local Storage**
-- **Kahn's Algorithm / Topological Sorting**
+* **React**
+* **Vite**
+* **JavaScript**
+* **Tailwind CSS**
+* **Local Storage**
+* **Kahn's Algorithm / Topological Sorting**
 
 The project intentionally avoids unnecessary backend infrastructure for this use case.
 
@@ -177,7 +172,7 @@ The project intentionally avoids unnecessary backend infrastructure for this use
 
 ## 🔄 User Flow
 
-```
+```text
 Choose Target Role
         ↓
 Select Existing Skills
@@ -195,7 +190,6 @@ Follow Learning Phases
 Complete Recommended Projects
         ↓
 Track Progress
-
 ```
 
 ---
@@ -224,16 +218,16 @@ Available study time influences scheduling, but the application does not pretend
 
 The application was validated through:
 
-- Engine tests
-- ESLint
-- Production build
-- Roadmap generation scenarios
-- Skill gap behavior
-- Dependency ordering
-- Role-based roadmap differences
-- Weekly-hour scheduling differences
-- Persistence across refreshes
-- Responsive/mobile behavior
+* Engine tests
+* ESLint
+* Production build
+* Roadmap generation scenarios
+* Skill gap behavior
+* Dependency ordering
+* Role-based roadmap differences
+* Weekly-hour scheduling differences
+* Persistence across refreshes
+* Responsive/mobile behavior
 
 ---
 
@@ -241,31 +235,27 @@ The application was validated through:
 
 ### 1. Clone the repository
 
-```
+```bash
 git clone https://github.com/rigel08/learning-path-generator.git
 cd learning-path-generator
-
 ```
 
 ### 2. Install dependencies
 
-```
+```bash
 npm install
-
 ```
 
 ### 3. Start the development server
 
-```
+```bash
 npm run dev
-
 ```
 
 ### 4. Build for production
 
-```
+```bash
 npm run build
-
 ```
 
 ---
@@ -288,10 +278,10 @@ The current version delivers a complete client-side personalized roadmap experie
 
 Learning technical skills is often less about finding more resources and more about knowing:
 
-- What to learn
-- In what order
-- Why it matters
-- What to build afterward
+* What to learn
+* In what order
+* Why it matters
+* What to build afterward
 
 Learning Path Generator turns that problem into a structured system:
 
@@ -307,10 +297,4 @@ Computer Science student focused on:
 
 **Backend Engineering · AI/LLM Engineering · Full-Stack Development**
 
-GitHub: [https://github.com/rigel08](https://github.com/rigel08)
-
-```
-
-Replace **everything** currently inside `README.md` with that and commit it.
-
-```
+GitHub: https://github.com/rigel08
